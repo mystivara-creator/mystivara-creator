@@ -2,73 +2,111 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=wave&color=0:080B12,35:123B5D,70:087E8B,100:312E81&height=210&section=header&text=MYSTIVARA&fontSize=58&fontColor=F0F7FA&fontAlignY=38&animation=twinkling&desc=ANDROID%20SYSTEMS%20%26%20NATIVE%20ENGINEERING&descSize=12&descAlignY=60" width="100%" alt="Mystivara" />
+<h1>Mystivara</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=7DD3FC&center=true&vCenter=true&repeat=true&width=620&height=35&lines=Membangun+sistem+yang+lebih+cerdas.;Fokus+pada+Android+dan+native+engineering.;Pengembang+CoreFlow+Engine." alt="Perkenalan Mystivara" />
+<p><strong>Android Systems &amp; Native Software Engineer</strong></p>
 
-<br/>
+<p>
+  Building deterministic native engines, platform frameworks, and typography infrastructure for Android &amp; HyperOS.
+</p>
 
-<a href="https://github.com/mystivara-creator/CoreFlow-Engine"><img src="https://img.shields.io/badge/PROYEK_UTAMA-CoreFlow_Engine-172432?style=for-the-badge&logo=android&logoColor=7DD3FC" alt="CoreFlow Engine" /></a>
-<a href="https://github.com/mystivara-creator?tab=repositories"><img src="https://img.shields.io/badge/SEMUA_PROYEK-Lihat_Repository-172432?style=for-the-badge&logo=github&logoColor=white" alt="Semua repository" /></a>
-
-</div>
-
-## Halo, saya Mystivara 👋
-
-Saya pengembang independen yang tertarik pada **Android, Linux, dan pengembangan software native**.
-
-Saya suka memahami cara kerja sistem, lalu membuat solusi yang membantu perangkat bekerja lebih stabil dan efisien.
-
-## Proyek utama
-
-<a href="https://github.com/mystivara-creator/CoreFlow-Engine">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101923,50:17435B,100:25345E&height=105&section=header&text=COREFLOW%20ENGINE&fontSize=28&fontColor=F0F7FA&fontAlignY=42&desc=Android%20System%20Optimization%20Framework&descSize=11&descAlignY=72" width="100%" alt="CoreFlow Engine" />
-</a>
-
-**CoreFlow Engine** membantu mengoptimalkan sistem Android melalui pengenalan kemampuan perangkat, pengaturan yang terkontrol, dan pemeriksaan hasil.
-
-Fokusnya sederhana: **performa stabil, penggunaan efisien, dan keamanan perangkat.**
-
-<a href="https://github.com/mystivara-creator/CoreFlow-Engine">Lihat CoreFlow Engine →</a>
-
-## Proyek lainnya
-
-- [Umbrella Project](https://github.com/mystivara-creator/Umbrella-Project) — pengembangan kernel Android.
-- [Kunzite Capability Suite](https://github.com/mystivara-creator/Kunzite-Capability-Suite) — riset kemampuan perangkat Android.
-
-## Teknologi yang saya gunakan
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cpp,rust,kotlin,python,ts,bash,linux,android,cmake,git&theme=dark&perline=5" alt="Teknologi" />
+<p>
+  <a href="https://mystivara-creator.github.io"><img src="https://img.shields.io/badge/Website-mystivara--creator.github.io-0F172A?style=flat-square&logo=googlechrome&logoColor=38BDF8" alt="Official Website" /></a>
+  <a href="https://t.me/VaraProjects"><img src="https://img.shields.io/badge/Telegram-Updates-0F172A?style=flat-square&logo=telegram&logoColor=38BDF8" alt="Telegram Channel" /></a>
+  <a href="https://t.me/VaraProjectsDiscussion"><img src="https://img.shields.io/badge/Telegram-Community-0F172A?style=flat-square&logo=telegram&logoColor=94A3B8" alt="Telegram Community" /></a>
+  <a href="https://instagram.com/mystivara"><img src="https://img.shields.io/badge/Instagram-@mystivara-0F172A?style=flat-square&logo=instagram&logoColor=94A3B8" alt="Instagram" /></a>
+</p>
 
 </div>
 
-## Aktivitas GitHub
+---
+
+## Overview
+
+Independent systems developer focused on **Android internals, Linux kernel interfaces, and native ARM64 engineering**. My work centers on turning low-level hardware and OS behavior into reliable, low-overhead software—prioritizing measurable stability, clean architecture, and reversible system control.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**Focus Areas**
+- Native C++ system daemons & zero-overhead runtime tuning
+- Android platform internals, HyperOS frameworks & Zygisk modules
+- Linux kernel interfaces, CPU/GPU scheduling, thermal & I/O policies
+- System-wide typography & font rasterization engines
+
+</td>
+<td width="50%" valign="top">
+
+**Engineering Principles**
+- Capability-aware adaptation over static hardware assumptions
+- Zero sub-shell overhead and predictable resource footprints
+- Evidence-based verification before retaining system mutations
+- Clean-room design with deterministic, reversible recovery paths
+
+</td>
+</tr>
+</table>
+
+---
+
+## Mystivara Ecosystem
+
+Official website and release hub: **[mystivara-creator.github.io](https://mystivara-creator.github.io)**
+
+### Flagship — [CoreFlow Engine](https://github.com/mystivara-creator/CoreFlow-Engine)
+
+> Next-generation native C++ system engine for Android providing real-time dynamic kernel and OS tuning with zero sub-shell overhead.
+
+CoreFlow Engine replaces static tweak scripts with a controlled runtime loop built around hardware capability discovery, coordinated mutation ownership, thermal-aware actuation, and verifiable recovery:
+
+```text
+Discover  ──▶  Evaluate  ──▶  Actuate  ──▶  Verify  ──▶  Retain / Restore
+```
+
+### Selected Projects
+
+| Project | Domain | Summary | Target / Stack |
+| :--- | :--- | :--- | :--- |
+| **[CoreFlow-Engine](https://github.com/mystivara-creator/CoreFlow-Engine)** | System Engine | Native C++ real-time kernel & OS tuning engine with zero sub-shell overhead | `C++` · `Linux` · `Android` |
+| **[CoreSurface](https://github.com/mystivara-creator/CoreSurface)** | Platform Module | Flagship feature unlock framework for Xiaomi, Redmi, and POCO devices | `HyperOS` · `Shell` |
+| **[CoreSurface-Leica-Companion](https://github.com/mystivara-creator/CoreSurface-Leica-Companion)** | Companion Framework | Clean-room guarded flashable builder for the CoreSurface Leica Camera Bridge | `HyperOS 2–4` · `Android 14–17` |
+| **[CoreType](https://github.com/mystivara-creator/CoreType)** | Typography Engine | Native Apple CoreText-parity San Francisco Pro & iOS 26.4 Emoji engine | `ARM64` · `HyperOS 1–4` · `Android 12–17` |
+| **[PixelType](https://github.com/mystivara-creator/PixelType)** | Typography Engine | System-wide Google Sans Flex (Material 3 Expressive) engine with `epoll` watcher & Zygisk FreeType Retina rasterizer | `C++` · `Zygisk` · `Shell` |
+| **[Umbrella-Project](https://github.com/mystivara-creator/Umbrella-Project)** | Custom Kernel | Device-specific Android/Linux kernel engineered for reliability, responsiveness, and energy efficiency | `Linux Kernel` · `Python` |
+| **[Android-Kernel-Builder](https://github.com/mystivara-creator/Android-Kernel-Builder)** | Build Automation | Automated Android kernel compilation pipeline powered by GitHub Actions | `TypeScript` · `GitHub Actions` |
+
+---
+
+## Technical Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Systems & Native** | `C++`, `Rust`, `CMake`, `ARM64`, `Zygisk`, `FreeType` |
+| **Platform & Kernel** | `Android Internals`, `HyperOS`, `Linux Kernel`, `KernelSU`, `sysfs` / `procfs` |
+| **Application & Scripting** | `Kotlin`, `Python`, `TypeScript`, `Bash / POSIX Shell` |
+| **Tooling & CI/CD** | `Git`, `GitHub Actions`, `HTML / CSS` |
+
+---
+
+## Contribution Activity
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mystivara-creator/mystivara-creator/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mystivara-creator/mystivara-creator/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/mystivara-creator/mystivara-creator/output/github-contribution-grid-snake.svg" alt="Animasi kontribusi GitHub" width="100%" />
-</picture>
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mystivara-creator/mystivara-creator/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mystivara-creator/mystivara-creator/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/mystivara-creator/mystivara-creator/output/github-contribution-grid-snake.svg" alt="GitHub contribution activity" width="100%" />
+  </picture>
 </div>
 
-## Terhubung
+---
 
 <div align="center">
-
-<a href="https://github.com/mystivara-creator"><img src="https://img.shields.io/badge/GitHub-mystivara--creator-172432?style=for-the-badge&logo=github" alt="GitHub" /></a>
-<a href="https://instagram.com/mystivara"><img src="https://img.shields.io/badge/Instagram-@mystivara-172432?style=for-the-badge&logo=instagram" alt="Instagram" /></a>
-<a href="https://t.me/VaraProjects"><img src="https://img.shields.io/badge/Telegram-Channel-172432?style=for-the-badge&logo=telegram" alt="Telegram channel" /></a>
-<a href="https://t.me/VaraProjectsDiscussion"><img src="https://img.shields.io/badge/Telegram-Diskusi-172432?style=for-the-badge&logo=telegram" alt="Telegram diskusi" /></a>
-
-<br/><br/>
-
-<sub>Terus belajar · Terus membangun · Terus berkembang</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=wave&color=0:312E81,50:087E8B,100:080B12&height=95&section=footer" width="100%" alt="" />
-
+  <sub>
+    <a href="https://mystivara-creator.github.io">Website</a> &nbsp;·&nbsp;
+    <a href="https://github.com/mystivara-creator?tab=repositories">Repositories</a> &nbsp;·&nbsp;
+    <a href="https://t.me/VaraProjects">Telegram Channel</a> &nbsp;·&nbsp;
+    <a href="https://t.me/VaraProjectsDiscussion">Discussion</a> &nbsp;·&nbsp;
+    <a href="https://instagram.com/mystivara">Instagram</a>
+  </sub>
 </div>
